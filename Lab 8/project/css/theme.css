@@ -1,0 +1,182 @@
+/* =========================================================
+   Pantai Permai Resort — Custom Bootstrap 5 Theme
+   ========================================================= */
+
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --brand-accent-hover: #E0A230;
+
+  /* Bootstrap Variable Overrides */
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --bs-heading-font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Base Typography & Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: var(--bs-body-color);
+}
+
+h1, h2, h3, .section-heading, .navbar-brand {
+  font-family: var(--bs-heading-font-family);
+}
+
+/* Custom Branded Button */
+.btn-brand-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-brand-accent:hover,
+.btn-brand-accent:focus {
+  background-color: var(--brand-accent-hover);
+  border-color: var(--brand-accent-hover);
+  color: var(--brand-dark);
+  transform: translateY(-1px);
+}
+
+/* Sticky Navigation Bar */
+.resort-navbar {
+  background-color: var(--brand);
+  box-shadow: 0 2px 10px rgba(11, 60, 73, 0.18);
+}
+
+.resort-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.resort-navbar .nav-link:hover,
+.resort-navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom-color: var(--brand-accent);
+}
+
+/* Hero Carousel Slides */
+.hero-slide {
+  min-height: 480px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 4rem 1rem;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, #0B3C49 0%, #155E75 55%, #B47B2B 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, #164E63 0%, #0E7490 65%, #0B3C49 100%);
+}
+
+.hero-text {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Section Helpers */
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.section-heading {
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.accent-bar {
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* Room Cards */
+.room-card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  border: 1px solid rgba(11, 60, 73, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(11, 60, 73, 0.14) !important;
+}
+
+.room-card-featured {
+  border: 2px solid var(--brand);
+}
+
+.room-img-placeholder {
+  height: 185px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-grad-1 {
+  background-image: linear-gradient(135deg, #7CC3D8 0%, #0E7490 100%);
+}
+
+.room-grad-2 {
+  background-image: linear-gradient(135deg, #E2A83E 0%, #2F7A7E 55%, #0E7490 100%);
+}
+
+.room-grad-3 {
+  background-image: linear-gradient(135deg, #9EC8D8 0%, #0B3C49 100%);
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 600;
+}
+
+/* Accordion & Modal Accents */
+.accordion-button:not(.collapsed) {
+  background-color: rgba(14, 116, 144, 0.08);
+  color: var(--brand-dark);
+}
+
+.accordion-button:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+.resort-modal-header {
+  background-color: var(--brand-dark);
+}
+
+/* Footer */
+.resort-footer {
+  background-color: var(--brand-dark);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: underline;
+  transition: color 0.15s ease;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
