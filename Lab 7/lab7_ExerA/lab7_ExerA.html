@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+  <!--
+    Error 1 (Line 8): .banner had position: static; changed to position: relative so absolute child positions inside it.
+    Error 2 (Line 11): background-color used rgb(0, 0, 0); changed to rgba(0, 0, 0, 0.5) for transparency.
+    Error 3 (Line 37): getElementsByClassName("slides") did not match class="slide"; changed to "slide".
+    Error 4 (Line 42): slides[slideIndex] caused out-of-bounds error; changed to slides[slideIndex - 1].
+    Error 5 (Line 43): setTimeout(showSlides(), 3000) called function immediately; changed to setTimeout(showSlides, 3000).
+    Error 6 (Line 47): getElementById("Join") had wrong capitalization; changed to "join".
+    Error 7 (Line 48): if (progress <= 100) allowed progress to exceed 100%; changed to if (progress < 100).
+    Error 8 (Line 50): style.width = progress lacked "%" unit; changed to progress + "%".
+    Error 9 (Line 54): querySelector("collapsible") lacked class dot; changed to ".collapsible".
+    Error 10 (Line 57): Assignment (=) used instead of comparison (===) in if (panel.style.display = "block").
+    Error 11 (Line 65): Extra closing }); caused a JavaScript SyntaxError.
+  -->
+
+  <!-- Fixed Side Navigation -->
+  <nav class="sidenav">
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#registration">Registration</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+    <!-- Banner Section -->
+    <section id="home" class="banner">
+      <img src="banner.png" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </section>
+
+    <!-- Automatic Slideshow Section -->
+    <section id="gallery" class="section">
+      <h2>Event Highlights</h2>
+      <div class="slide"><img src="photo1.png" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.png" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpeg" alt="Recycling booth"></div>
+    </section>
+
+    <!-- Volunteer Registration Progress Section -->
+    <section id="registration" class="section">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="status-msg"></p>
+      <button type="button" id="join">Join as Volunteer</button>
+      <button type="button" id="reset">Reset</button>
+    </section>
+
+    <!-- Collapsible FAQ Section -->
+    <section id="faq" class="section">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible">What should I bring on the event day?</button>
+      <div class="content"><p>Please bring a reusable water bottle, hat, and comfortable shoes.</p></div>
+
+      <button type="button" class="collapsible">Will e-certificates and merit points be provided?</button>
+      <div class="content"><p>Yes, all registered volunteers will receive UMT merit points and an e-certificate.</p></div>
+    </section>
+  </main>
+
+  <!-- Link to external JavaScript -->
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>
